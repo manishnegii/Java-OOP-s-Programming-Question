@@ -1,0 +1,1 @@
+#### Multiple Interfaces: Create two interfaces Camera and MusicPlayer and implement both in a class SmartPhone

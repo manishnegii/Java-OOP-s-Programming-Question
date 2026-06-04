@@ -1,0 +1,1 @@
+##### Abstract Class: Create an abstract class Vehicle with an abstract method getMileage() and implement it in Car and Bike.

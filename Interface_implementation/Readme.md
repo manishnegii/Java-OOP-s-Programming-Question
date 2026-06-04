@@ -1,0 +1,1 @@
+#### Interface Implementation: Create an interface Payment with pay() method and implement it for UPI and CreditCard.

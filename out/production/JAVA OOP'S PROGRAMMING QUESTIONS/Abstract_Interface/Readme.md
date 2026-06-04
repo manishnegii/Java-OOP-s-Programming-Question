@@ -1,0 +1,1 @@
+##### Abstract vs Interface: Design a system where both abstract class and interface are used meaningfully.

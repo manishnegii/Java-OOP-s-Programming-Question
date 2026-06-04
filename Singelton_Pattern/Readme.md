@@ -1,0 +1,1 @@
+#########Singleton Pattern: Implement a thread-safe Singleton class.

@@ -1,0 +1,1 @@
+##### Inheritance: Create a base class Employee and a derived class Manager that adds a bonus calculation
